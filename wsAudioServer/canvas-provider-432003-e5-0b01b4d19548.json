@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "canvas-provider-432003-e5",
+  "private_key_id": "0b01b4d195480367724d0982149a6b64a48f7a6d",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCTT2pdCuIlRjy+\nvq8KJ2SCaaQuB+ScDJd9vCjGe0eBn+WMKVemqpoGzHkvhD6r/b28RLuKNmUz4hLx\nCIE971BweBR3L7+NUKm7TiRNFRkPpgjzf3NUNR9o9X8CnLTt+O+raUTckXITDLvD\nOixCAPM0y5aglQH5EhM5Eroz+Of4qaYswlL5KpWyLuLSHCDR+G/2OK678QGrFYub\nD2cEyVctpu2qmf2oP+VsZYghhxHIIyaOmZVQyAZSUdoPgcYtEKSqNQ/bnx2UQejZ\nc4xRFG9J8jPgrtgnEKeaarsM/9yNAy01I8ns6Bs+FERBCvosStvtPyoMBkH3YS+F\nLWiVhlqPAgMBAAECggEAN+44MTl3obVoTPfzV8SbKdTYbE284+73+dpeFPYrsTC3\npB7yU6qErr4l6P+qF/1Qc9IY7qI2jJtym6eiApUBkqJVCufLL+mHeEF0EPxItqNQ\n1Lr4W+mLkntbjO9Y1t3kic1/QsvKZyc3hyloMmtP7CS8fR32UM4nFE1i+2avFL8p\nifoT+ZCFcy3YbpAmG+DK2rncGk19VsRLZG/i8gChij4rqTRGnV0R5X1Yuk1wOc/D\ngudYCsG3osM9ntfXpcq5MJkVNZqsowL4O+7trTtfsfDiQFHKI4Y665H/B+/eRHH2\nhxCoBXOVn6omjhdug0aI1697HazIFHcOCEWOC6yQSQKBgQDEmbVcFYCZICDri8gS\nmGSGWsqj8UqPE4tGELgzcBH2ILX2h+/37LFTaCTFGldS9y1Cw+LLZWV0E7AUSHAS\nQz6D5PF+06l4GCm1f89STQu6KUNLEuDBeryD+I65Ig9LyIpuYAfYuWUfidmJIpLx\nS9YH5smDQrAXvgNrVzmdOeKgvQKBgQC/0UxB8e22nTwXePCnpDnKhXUSGtR1vMwa\nlxMRxnQesXuMN5SinCvH6RRYfNRsHhdC4NsI0fcrU85jaWlPxbShz76n6keJoK7o\nvdNpfnEfaUqBYAUQT9WcaCoRWcPCLZ/ce4yGRn9R4qGcM10/l5hfYD2s/RZHLsSh\n5WJLzZr7OwKBgCtDgAuRl8karuPm0NJ2wrhmRm2pbbTqoh17FG4NXYaCUEi+RWqT\npborEtxlHY5eYpFstf34hEj1BCySfEcokRtJSHOWdJa/Cn6sb5024zvGVM6yis9J\nCS8phY7sFd2hdgUwEMn6kmxMU5jACQIcpC789J90D3hKEkqO2VjmIh8pAoGAck+4\nslQK5hkuBo78W+tyxU5jRjbXBpNMz0vZAW7TJLeAeT9mRMHtFWXByjoaHZSRKDn4\nTnlSY2++P2BCclfQHd5AMLFdkJdBpVH6+5Nuttl4nUErw1zQYDVzXIOyNbYa3rqC\nNEMu/Q2iYgP6PjuJgs1H9B+fdyxX4mNhAOu2wKECgYAn8pz96N6ZoFObhn9bb4am\nxMlsOob2fiCBhDlQ0C0Mb99BF2ZYr8MIONTfmkkMA4+BV91QnHkVymWwGh0YXudi\nYVZI2zkS+vHihBBZnfI6ITXHu+h3h6IX5z9TalM7SRT6s+UIJv/Fajo+qrQJcK8Q\nX+DuPMbz/5a57pJoWzqDsQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "esteban@canvas-provider-432003-e5.iam.gserviceaccount.com",
+  "client_id": "113520084134390874861",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/esteban%40canvas-provider-432003-e5.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
